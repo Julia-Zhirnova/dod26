@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Debug Quest</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Rubik:wght@400;500;600;700&family=Golos+Text:wght@400;600;700&family=JetBrains+Mono:wght@400;700&family=Press+Start+2P&display=swap">
+<link rel="stylesheet" href="style.css">
+<div id="bootload"><div>DEBUG QUEST</div><div class="bl"><i></i></div><small>Загрузка мира… ⌛ (Зависон тут ни при чём)</small></div>
+
+<div id="app">
+  <div id="hud" hidden></div>
+  <div id="stage">
+    <div id="view">
+      <canvas id="cv" hidden></canvas>
+      <div id="hint" hidden></div>
+      <div id="panel" hidden></div>
+      <button id="exitBtn" class="btn small" type="button" hidden onclick="askExit()">✕ Выйти из задания</button>
+      <button id="skipBtn" class="btn small" type="button" hidden onclick="skipTask()">⏭ Пропустить (создатель)</button>
+      <button id="atkBtn" class="btn" type="button" hidden aria-label="Выстрел битом">⚡</button>
+      <div id="modal" hidden></div>
+    </div>
+    <div id="dlg" hidden>
+      <canvas id="dlgPortrait" width="84" height="84"></canvas>
+      <div style="min-width:0">
+        <div id="dlgName"></div>
+        <div id="dlgText"></div>
+        <div id="dlgOpts" hidden></div>
+      </div>
+      <div id="dlgMore" hidden>▼ дальше</div>
+      <button id="dlgSkip" type="button">Пропустить ▸▸</button>
+    </div>
+  </div>
+</div>
+<div id="toasts"></div>
+
+<script src="js/data-art.js"></script>
+<script src="js/data-ui.js"></script>
+<script src="js/data-hub-1.js"></script>
+<script src="js/data-hub-2.js"></script>
+<script src="js/data-hub-3.js"></script>
+<script src="js/data-hub-4.js"></script>
+<script src="js/game-01.js"></script>
+<script src="js/game-02.js"></script>
+<script src="js/game-03.js"></script>
+<script src="js/game-04.js"></script>
+<script src="js/game-05.js"></script>
+<script src="js/game-06.js"></script>
+<script src="js/game-07.js"></script>
+<script src="js/game-08.js"></script>
+<script src="js/game-09.js"></script>
+<script src="js/game-10.js"></script>
+<script src="js/game-11.js"></script>
+<script src="js/game-12.js"></script>
+<script src="js/game-13.js"></script>
+
+
+</body></html>
